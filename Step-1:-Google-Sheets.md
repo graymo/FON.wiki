@@ -13,4 +13,4 @@
 **2.** Export as CSV and JSON
    * CSV for text list
    * JSON for map
-      * convert to geoJSON?
+      * convert to geoJSON from CSV
