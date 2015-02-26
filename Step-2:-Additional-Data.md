@@ -1,4 +1,4 @@
 **1.** Get additional layers:
-   * Neighbourhood boundaries
+   * Neighbourhood boundaries http://app.kitchener.ca/opendata/ds_detail.aspx?dsid=59
    * Other?
-   * Source: most likely Region of Waterloo Open Data Catalogue
+   * 
