@@ -5,6 +5,7 @@
      * Grouping
      * Popups
      * Marker clustering
+        * https://github.com/Leaflet/Leaflet.markercluster
      * Spiderfy
      * Layers
      * Legend
