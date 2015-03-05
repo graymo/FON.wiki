@@ -7,7 +7,4 @@
      * Popups
      * Marker clustering
         * https://github.com/Leaflet/Leaflet.markercluster
-     * Spiderfy
-     * Layers
      * Legend
-     * JSON shapes and points
