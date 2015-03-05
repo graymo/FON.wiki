@@ -10,7 +10,9 @@
       * It is important to have accurate addresses or postal codes
          * These can be duplicate (we will use marker clustering/spiderfy)
 
-**2.** Export as CSV and JSON
+**2.** It is important to include a "popupContencolumn" 
+
+**3.** Export as CSV and JSON
    * CSV for text list: export from Google Sheet as CSV (no coords)
    * JSON for map
       * convert to geoJSON from CSV with https://github.com/gavreh/csv-to-geojson (with coords)
