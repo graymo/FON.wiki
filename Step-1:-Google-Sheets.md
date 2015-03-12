@@ -15,5 +15,5 @@
 **3.** Export as CSV and JSON
    * CSV for text list: export from Google Sheet as CSV (no coords)
    * JSON for map
-      * convert to geoJSON from CSV with https://github.com/gavreh/csv-to-geojson (with coords)
+      * convert to geoJSON from CSV http://csv.togeojson.com/ (with coords)
       * prettify geoJson with http://www.bodurov.com/JsonFormatter/ for easier reading
