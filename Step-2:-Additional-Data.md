@@ -1,5 +1,5 @@
 **1.** Get additional layers:
-   * Wards
+   * Ward boundary files
    * Other:
       * Neighbourhood boundaries http://app.kitchener.ca/opendata/ds_detail.aspx?dsid=59
          * Issue: Kitchener has JSON (yay!) but the coordinates are in UTM projection (boo), which does not seem to play with GitHub and is also not the standard for JSON (that being WGS84)
